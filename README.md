@@ -1,2 +1,5 @@
-# Credit-Risk-Analytics-Dashboard---Dashboard-de-An-lisis-de-Riesgo-Crediticio
-Una institución financiera necesita identificar qué clientes tienen mayor probabilidad de incumplir pagos para tomar mejores decisiones de crédito.
+¿Cuántos clientes existen?
+¿Cuántos presentan riesgo alto, medio y bajo?
+¿Cuál es la tasa de morosidad?
+¿Qué grupos tienen más riesgo?
+¿Cómo evoluciona la morosidad?
