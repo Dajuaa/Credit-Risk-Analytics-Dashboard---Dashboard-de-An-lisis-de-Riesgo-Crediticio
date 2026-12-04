@@ -1,0 +1,31 @@
+# Dashboard de Riesgo Crediticio
+
+## Objetivo
+
+Analizar una cartera de créditos para identificar patrones de riesgo y construir indicadores que apoyen la toma de decisiones.
+
+## Dataset
+
+- 37.408 registros
+- 11 variables
+- Información relacionada con préstamos, clientes y calidad de cartera.
+
+## Hallazgos iniciales
+
+### Calidad de la cartera
+
+- Préstamos buenos (G): 33.254
+- Préstamos riesgosos (B): 4.154
+- Tasa de riesgo: 11,10%
+
+### Distribución de clientes
+
+- Rural: 26.144
+- Semi-urban: 8.529
+- Urban: 2.629
+
+## Próximos pasos
+
+- Analizar riesgo por tipo de cliente.
+- Evaluar variables asociadas a préstamos riesgosos.
+- Construir dashboard en Power BI.
